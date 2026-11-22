@@ -1,49 +1,163 @@
+:root {
+    --zemin: #1e1e1e;
+    --kart: #2b2b2b;
+    --metin: whitesmoke;
+    --vurgu: #4cc9f0;
+    --kenar: #444;
+}
+
 html {
     font-size: 22px;
 }
 
 body {
-    background-color: #333;
-    color: whitesmoke;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--metin);
+    background-color: var(--zemin);
 }
 
-a {
-color: aliceblue;
-}
-
-a:visited {
-    color: lightgray;
-}
-
-a:hover {
-    color: #eee;
-}
-a.active{
-    color: #eee;
-    font-weight: bold;
-    text-decoration: underline;
-}
-nav ul{
-    display: flex;
-    gap: 1rem;
-    list-style: none;
-    padding: 0;
+main {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: var(--kart);
+    border-radius: 12px;
 }
 
 section {
     margin-bottom: 2rem;
 }
 
+a {
+    color: var(--vurgu);
+}
+
+a:visited {
+    color: lightgray;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--kenar);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 16px;
+}
+
+header {
+    background-color: var(--kart);
+    padding: 12px 24px;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: var(--metin);
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--vurgu);
+    color: #111;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--kenar);
+}
+
+th {
+    background-color: var(--vurgu);
+    color: #111;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--zemin);
+}
+
 form {
     font-size: 1.2rem;
 }
 
-input, button, select {
-    font-size: 1rem;
-    padding: 0.2rem;
+form div {
+    margin-bottom: 16px;
 }
-table, th, td {
-    border: 1px solid gray;
-    border-collapse: collapse;
-    padding: 0.4rem;
+
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+input[type="radio"] + label {
+    display: inline;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px 10px;
+    border: 1px solid var(--kenar);
+    border-radius: 6px;
+    background-color: var(--zemin);
+    color: var(--metin);
+    font: inherit;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--vurgu);
+}
+
+button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--vurgu);
+    color: #111;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin: 12px;
+        padding: 16px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
 }
