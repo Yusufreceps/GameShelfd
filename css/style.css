@@ -146,6 +146,14 @@ button:hover {
     opacity: 0.85;
 }
 
+body.acik {
+    --zemin: #f2f4f7;
+    --kart: white;
+    --metin: #1f2937;
+    --kenar: #d0d5dd;
+    --vurgu: #0b7285;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-wrap: wrap;

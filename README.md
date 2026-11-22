@@ -4,8 +4,8 @@ Bu proje BLM2537 Ağ Tabanlı Programlama dersi için geliştirmiş olduğum bir
 
 ## Kullanılan Teknolojiler
 * HTML5 (Semantik etiketler kullanılmıştır).
-* CSS3 (Flexbox ve Grid ile sayfa düzeni sağlanmıştır. Mobile uyumludur). `geliştirme aşamasında`
-* JavaScript (DOM manipulasyonu, form doğrulaması ve localStorage veri yönetimi kullanılmıştır). `geliştirme aşamasında`
+* CSS3 (Flexbox ve Grid ile sayfa düzeni sağlanmıştır. Mobile uyumludur).
+* JavaScript (DOM manipulasyonu, form doğrulaması ve localStorage veri yönetimi kullanılmıştır).
 
 ## Nasıl açılır ve çalıştırılır?
 Proje herhangi bir harici sunucu veya veritabanı kurulumu gerektirmez. Veriler `localStorage` belleğinde saklanır. Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
