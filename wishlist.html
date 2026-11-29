@@ -27,7 +27,47 @@
     <hr>
     <main>
         <h1>İstek Listesi</h1>
-        <p>Oyun ekleme, çıkarma fonksiyonları eklenecek.</p>
+        <section id="istek-ekle">
+        <h2>Listeye Oyun Ekle</h2>
+        <form id="istekFormu">
+            <div>
+                <label for="istekAdi">Oyun Adı</label>
+                <input type="text" id="istekAdi" name="istekAdi">
+            </div>
+
+            <div>
+                <label for="istekPlatform">Platform</label>
+                <select id="istekPlatform" name="istekPlatform">
+                    <option value="">Seçiniz</option>
+                    <option value="PC">PC</option>
+                    <option value="PlayStation">PlayStation</option>
+                    <option value="Switch">Switch</option>
+                    <option value="XBOX">XBOX</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="oncelik">Öncelik</label>
+                <select id="oncelik" name="oncelik">
+                    <option value="">Seçiniz</option>
+                    <option value="Yüksek">Yüksek</option>
+                    <option value="Orta">Orta</option>
+                    <option value="Düşük">Düşük</option>
+                </select>
+            </div>
+
+                <p id="istekHata"></p>
+                <button type="submit">Listeye Ekle</button>
+            </form>
+        </section>
+
+<section id="istek-listesi-bolumu">
+    <h2>Oynamak İstediklerim</h2>
+    <ul id="istek-listesi">
+        <li>Hades II (PC, Yüksek öncelik)</li>
+        <li>Silksong (Switch, Orta öncelik)</li>
+    </ul>
+</section>
     </main>
     <hr>
     <footer>
