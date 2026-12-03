@@ -18,3 +18,4 @@ Proje herhangi bir harici sunucu veya veritabanı kurulumu gerektirmez. Veriler 
 ## Geliştirici bilgileri
 * **Yusuf Recep Sertkaya**
 * **25290252**
+* https://drive.google.com/drive/u/4/folders/1bJYGCULwwmW3Xtupj_wbO7JoJO37bBYn
