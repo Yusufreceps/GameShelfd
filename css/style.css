@@ -154,6 +154,20 @@ body.acik {
     --vurgu: #0b7285;
 }
 
+.kartlar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.kartlar section {
+    margin-bottom: 0;
+    padding: 16px;
+    background-color: var(--zemin);
+    border: 1px solid var(--kenar);
+    border-radius: 10px;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-wrap: wrap;
@@ -167,5 +181,63 @@ body.acik {
     table {
         display: block;
         overflow-x: auto;
+    }
+    
+    html {
+        font-size: 16px;
+    }
+
+    table, tbody {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "oyun yorum"
+            "puan yorum"
+            "platform platform"
+            "tur tur"
+            "durum durum";
+        gap: 4px 12px;
+        margin-bottom: 16px;
+        padding: 12px;
+        border: 1px solid var(--kenar);
+        border-radius: 10px;
+    }
+
+    td {
+        padding: 2px 0;
+        border-bottom: none;
+    }
+
+    td.oyun {
+        grid-area: oyun;
+        font-weight: bold;
+    }
+
+    td.puan {
+        grid-area: puan;
+    }
+
+    td.yorum {
+        grid-area: yorum;
+    }
+
+    td.platform {
+        grid-area: platform;
+    }
+
+    td.tur {
+        grid-area: tur;
+    }
+
+    td.durum {
+        grid-area: durum;
     }
 }
