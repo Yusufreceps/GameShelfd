@@ -9,6 +9,7 @@
     <link rel="icon" href="img/trflag.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/tema.js" defer></script>
+    <script src="js/ekle.js" defer></script>
 </head>
 
 <body>
@@ -48,6 +49,18 @@
                 </select>
             </div>
             <div>
+            <label for="tur">Tür</label>
+            <select id="tur" name="tur">
+                <option value="">Seçiniz</option>
+                <option value="Aksiyon">Aksiyon</option>
+                <option value="RPG">RPG</option>
+                <option value="Macera">Macera</option>
+                <option value="Strateji">Strateji</option>
+                <option value="Simülasyon">Simülasyon</option>
+                <option value="Spor">Spor</option>
+            </select>
+            </div>
+            <div>
                 <p>Oynanma Durumu</p>
                 <input type="radio" id="oynadim" name="durum" value="Oynadım">
                 <label for="oynadim">Oynadım</label>
@@ -59,6 +72,7 @@
                 <label for="yorum">Yorum</label>
                 <textarea id="yorum" name="yorum" rows="4" cols="40"></textarea>
             </div>
+            <p id="hataMesaji"></p>
             <button type="submit">Oyunu Ekle</button>
         </form>
     </main>

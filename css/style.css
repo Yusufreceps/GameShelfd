@@ -203,7 +203,8 @@ body.acik {
             "puan yorum"
             "platform platform"
             "tur tur"
-            "durum durum";
+            "durum durum"
+            "sil sil";
         gap: 4px 12px;
         margin-bottom: 16px;
         padding: 12px;
@@ -240,4 +241,8 @@ body.acik {
     td.durum {
         grid-area: durum;
     }
+
+    td.sil {
+        grid-area: sil;
+}
 }
