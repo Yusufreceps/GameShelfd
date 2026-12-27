@@ -2,10 +2,10 @@ const form = document.querySelector("#istekFormu");
 const liste = document.querySelector("#istek-listesi");
 const hata = document.querySelector("#istekHata");
 
-let istekler = JSON.parse(localStorage.getItem("istekler")) || [];
+let istekler = JSON.parse(localStorage.getItem(veriAnahtari("istekler"))) || [];
 
 function kaydet() {
-    localStorage.setItem("istekler", JSON.stringify(istekler));
+    localStorage.setItem(veriAnahtari("istekler"), JSON.stringify(istekler));
 }
 
 function listeyiCiz() {

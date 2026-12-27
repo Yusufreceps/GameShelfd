@@ -1,11 +1,22 @@
 # GameShelfd
 
-Bu proje BLM2537 Ağ Tabanlı Programlama dersi için geliştirmiş olduğum bir projedir. 
+Bu proje BLM2537 Ağ Tabanlı Programlamaya Giriş dersi için geliştirdiğim bir oyun arşivi sitesidir (Letterboxd benzeri).
+
+## Özellikler
+* Hesap oluşturma ve giriş yapma (e-posta, kullanıcı adı, şifre kuralları), profil fotoğrafı sistemleri
+*  Katalogdan arama kutusu aracılığıyla oyun seçip puan, durum ve yorum bilgileriyle profile arşivleme
+* Profilde kayıtlı oyunları listeleme ve silme
+* İstek listesi sistemi: ekleme, öncelik güncelleme ve silme
+* Profildeki oyunların türlerine göre 5 adet (3 adet sevilen, 2 adet daha az tercih edilen) öneri oyun sistemi
+* Rastgele oyun, haftanın oyunu, karanlık/aydınlık mod sekmeleri
 
 ## Kullanılan Teknolojiler
-* HTML5 (Semantik etiketler kullanılmıştır).
-* CSS3 (Flexbox ve Grid ile sayfa düzeni sağlanmıştır. Mobile uyumludur).
-* JavaScript (DOM manipulasyonu, form doğrulaması ve localStorage veri yönetimi kullanılmıştır).
+* HTML5: semantik etiketler, form ve tablo.
+* CSS3: Flexbox ve Grid, CSS değişkenleri, medya sorgusuyla mobil uyum.
+* JavaScript: DOM işlemleri, olaylar, form doğrulaması, localStorage ile veri saklama.
+
+## Not
+Veriler (hesaplar dahil) kullanıcının tarayıcısındaki `localStorage` içinde tutulur, sunucu yoktur. Şifreler özetlenerek saklanır ancak bu bir ders projesidir ve gerçek bir güvenlik sağlamaz.
 
 ## Nasıl açılır ve çalıştırılır?
 Proje herhangi bir harici sunucu veya veritabanı kurulumu gerektirmez. Veriler `localStorage` belleğinde saklanır. Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:

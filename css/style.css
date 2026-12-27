@@ -209,6 +209,70 @@ body.acik {
     color: inherit;
 }
 
+#profilBolumu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--vurgu);
+    color: #111;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.oyun-gorseli {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.oyun-gorseli img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.oyun-gorseli.gorselsiz {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: white;
+}
+
+.oneri-izgara {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+td.oyun .oyun-gorseli {
+    width: 90px;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-wrap: wrap;
@@ -281,4 +345,8 @@ body.acik {
     td.sil {
         grid-area: sil;
     }
+}
+header button {
+    margin-top: 8px;
+    margin-right: 8px;
 }

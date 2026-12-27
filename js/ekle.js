@@ -11,6 +11,7 @@ function oneriListesiniKapat() {
 }
 
 arama.addEventListener("input", function () {
+    hata.textContent = "";
     seciliOyun = null;
     const yazi = arama.value.trim().toLocaleLowerCase("tr");
 
@@ -71,7 +72,7 @@ form.addEventListener("submit", function (olay) {
     } else if (yorum.length > 200) {
         hata.textContent = "Yorum en fazla 200 karakter olabilir.";
     } else {
-        const kayitlar = JSON.parse(localStorage.getItem("kutuphane")) || [];
+        const kayitlar = JSON.parse(localStorage.getItem(veriAnahtari("kutuphane"))) || [];
 
         const zatenVar = kayitlar.some(function (k) {
             return k.oyunId === seciliOyun.id;
@@ -89,7 +90,7 @@ form.addEventListener("submit", function (olay) {
                 durum: durum.value,
                 yorum: yorum
             });
-            localStorage.setItem("kutuphane", JSON.stringify(kayitlar));
+            localStorage.setItem(veriAnahtari("kutuphane"), JSON.stringify(kayitlar));
 
             hata.textContent = "Oyun profilinize eklendi!";
             form.reset();

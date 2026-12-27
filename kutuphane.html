@@ -8,11 +8,14 @@
     <title>Profilim</title>
     <link rel="icon" href="img/trflag.png">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/kutuphane.js" defer></script>
     <script src="js/tema.js" defer></script>
+    <script src="js/hesap.js" defer></script>
+    <script src="js/oyunlar.js" defer></script>
+    <script src="js/profil.js" defer></script>
+    <script src="js/kutuphane.js" defer></script>
 </head>
 
-<body>
+<body data-giris-gerekli>
     <header>
         <nav>
         <ul>
@@ -27,7 +30,17 @@
     </header>
     <hr>
     <main>
-        <h1>Profilim</h1>
+        <section id="profilBolumu">
+            <div id="avatar" class="avatar"></div>
+            <div>
+                <h1>Profilim</h1>
+                <p id="profilAdi"></p>
+                <label for="fotoSecimi">Profil fotoğrafı</label>
+                <input type="file" id="fotoSecimi" accept="image/*">
+                <button type="button" id="fotoKaldir">Fotoğrafı kaldır</button>
+                <p id="fotoHata"></p>
+            </div>
+        </section>
         <p id="toplam"></p>
         <table>
             <thead>

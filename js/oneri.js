@@ -1,4 +1,7 @@
-const kayitlar = JSON.parse(localStorage.getItem("kutuphane")) || [];
+let kayitlar = [];
+if (aktifKullanici() !== null) {
+    kayitlar = JSON.parse(localStorage.getItem(veriAnahtari("kutuphane"))) || [];
+}
 
 const mesaj = document.querySelector("#oneri-mesaj");
 const listeler = document.querySelector("#oneri-listeleri");
@@ -74,7 +77,7 @@ const kesifler = adaylar
     })
     .slice(0, 2);
 
-function ciz(liste, oneriler, etiket, alan) {
+function ciz(liste, oneriler) {
     liste.textContent = "";
 
     if (oneriler.length === 0) {
@@ -86,16 +89,23 @@ function ciz(liste, oneriler, etiket, alan) {
 
     oneriler.forEach(function (o) {
         const madde = document.createElement("li");
-        madde.textContent = o.oyun.ad + " (" + etiket + ": " + o[alan].join(", ") + ")";
+        madde.appendChild(oyunGorseli(o.oyun));
         liste.appendChild(madde);
     });
 }
 
-if (kayitlar.length === 0) {
+if (aktifKullanici() === null) {
+    mesaj.textContent = "Öneri almak için ";
+    const baglanti = document.createElement("a");
+    baglanti.href = "giris.html";
+    baglanti.textContent = "giriş yapın";
+    mesaj.appendChild(baglanti);
+    mesaj.append(".");
+} else if (kayitlar.length === 0) {
     mesaj.textContent = "Öneri almak için profilinize oyun ekleyin.";
 } else {
     mesaj.textContent = "";
     listeler.classList.remove("gizli");
-    ciz(yakinListe, yakinlar, "ortak türler", "ortak");
-    ciz(kesifListe, kesifler, "yeni türler", "yeni");
+    ciz(yakinListe, yakinlar);
+    ciz(kesifListe, kesifler);
 }

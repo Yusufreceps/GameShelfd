@@ -50,3 +50,23 @@ const katalog = [
     { id: 49, ad: "God of War (2018)", turler: ["aksiyon", "macera", "hikaye", "fantezi"] },
     { id: 50, ad: "The Last of Us Part I", turler: ["hayatta kalma", "hikaye", "aksiyon"] }
 ];
+
+function oyunGorseli(oyun) {
+    const kutu = document.createElement("div");
+    kutu.className = "oyun-gorseli";
+    kutu.title = oyun.ad;
+
+    const resim = document.createElement("img");
+    resim.src = "img/oyunlar/" + oyun.id + ".jpg";
+    resim.alt = oyun.ad;
+
+    resim.addEventListener("error", function () {
+        resim.remove();
+        kutu.classList.add("gorselsiz");
+        kutu.style.backgroundColor = "hsl(" + ((oyun.id * 47) % 360) + ", 45%, 35%)";
+        kutu.textContent = oyun.ad;
+    });
+
+    kutu.appendChild(resim);
+    return kutu;
+}

@@ -1,10 +1,10 @@
 const govde = document.querySelector("#oyunGovdesi");
 const toplam = document.querySelector("#toplam");
 
-let oyunlar = JSON.parse(localStorage.getItem("kutuphane")) || [];
+let oyunlar = JSON.parse(localStorage.getItem(veriAnahtari("kutuphane"))) || [];
 
 function kaydet() {
-    localStorage.setItem("kutuphane", JSON.stringify(oyunlar));
+    localStorage.setItem(veriAnahtari("kutuphane"), JSON.stringify(oyunlar));
 }
 
 function hucre(sinif, yazi) {
@@ -20,7 +20,20 @@ function tabloyuCiz() {
     oyunlar.forEach(function (oyun) {
         const satir = document.createElement("tr");
 
-        satir.appendChild(hucre("oyun", oyun.ad));
+        const oyunHucresi = document.createElement("td");
+        oyunHucresi.className = "oyun";
+
+        const katalogOyunu = katalog.find(function (o) {
+            return o.id === oyun.oyunId;
+        });
+
+        if (katalogOyunu !== undefined) {
+            oyunHucresi.appendChild(oyunGorseli(katalogOyunu));
+        } else {
+            oyunHucresi.textContent = oyun.ad;
+        }
+
+        satir.appendChild(oyunHucresi);
         satir.appendChild(hucre("platform", oyun.platform));
         satir.appendChild(hucre("puan", oyun.puan));
         satir.appendChild(hucre("durum", oyun.durum));
