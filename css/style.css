@@ -168,6 +168,47 @@ body.acik {
     border-radius: 10px;
 }
 
+.gizli {
+    display: none;
+}
+
+.arama-kutusu {
+    position: relative;
+}
+
+#oneriListesi {
+    position: absolute;
+    z-index: 5;
+    width: 100%;
+    max-width: 400px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+    background-color: var(--zemin);
+    border: 1px solid var(--kenar);
+    border-radius: 6px;
+}
+
+#oneriListesi li {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+#oneriListesi li:hover {
+    background-color: var(--vurgu);
+    color: #111;
+}
+
+#oneriListesi li.yok {
+    cursor: default;
+    opacity: 0.7;
+}
+
+#oneriListesi li.yok:hover {
+    background-color: transparent;
+    color: inherit;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-wrap: wrap;
@@ -202,7 +243,6 @@ body.acik {
             "oyun yorum"
             "puan yorum"
             "platform platform"
-            "tur tur"
             "durum durum"
             "sil sil";
         gap: 4px 12px;
@@ -234,15 +274,11 @@ body.acik {
         grid-area: platform;
     }
 
-    td.tur {
-        grid-area: tur;
-    }
-
     td.durum {
         grid-area: durum;
     }
 
     td.sil {
         grid-area: sil;
-}
+    }
 }

@@ -22,7 +22,6 @@ function tabloyuCiz() {
 
         satir.appendChild(hucre("oyun", oyun.ad));
         satir.appendChild(hucre("platform", oyun.platform));
-        satir.appendChild(hucre("tur", oyun.tur));
         satir.appendChild(hucre("puan", oyun.puan));
         satir.appendChild(hucre("durum", oyun.durum));
         satir.appendChild(hucre("yorum", oyun.yorum));

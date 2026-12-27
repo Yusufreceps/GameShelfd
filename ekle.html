@@ -9,6 +9,7 @@
     <link rel="icon" href="img/trflag.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/tema.js" defer></script>
+    <script src="js/oyunlar.js" defer></script>
     <script src="js/ekle.js" defer></script>
 </head>
 
@@ -28,52 +29,45 @@
     <hr>
     <main>
         <h1>Profile Oyun Ekle</h1>
-        <form id="oyunFormu">
-            <div>
-                <label for="oyunAdi">Oyun Adı</label>
-                <input type="text" id="oyunAdi" name="oyunAdi" required>
-            </div>
+        <form id="oyunFormu" novalidate>
+    <div class="arama-kutusu">
+        <label for="oyunArama">Oyun</label>
+        <input type="text" id="oyunArama" name="oyunArama" autocomplete="off" placeholder="Oyun adı yazın...">
+        <ul id="oneriListesi" class="gizli"></ul>
+    </div>
 
-            <div>
-                <label for="puan">Puan (1-10)</label>
-                <input type="number" id="puan" name="puan" min="1" max="10" required>
-            </div>
-            <div>
-                <label for="platform">Platform</label>
-                <select id="platform" name="platform">
-                    <option value="">Seçiniz</option>
-                    <option value="PC">PC</option>
-                    <option value="PlayStation">PlayStation</option>
-                    <option value="Switch">Switch</option>
-                    <option value="XBOX">XBOX</option>
-                </select>
-            </div>
-            <div>
-            <label for="tur">Tür</label>
-            <select id="tur" name="tur">
-                <option value="">Seçiniz</option>
-                <option value="Aksiyon">Aksiyon</option>
-                <option value="RPG">RPG</option>
-                <option value="Macera">Macera</option>
-                <option value="Strateji">Strateji</option>
-                <option value="Simülasyon">Simülasyon</option>
-                <option value="Spor">Spor</option>
-            </select>
-            </div>
-            <div>
-                <p>Oynanma Durumu</p>
-                <input type="radio" id="oynadim" name="durum" value="Oynadım">
-                <label for="oynadim">Oynadım</label>
+    <div>
+        <label for="puan">Puan (1-10)</label>
+        <input type="number" id="puan" name="puan" min="1" max="10">
+    </div>
 
-                <input type="radio" id="oynuyorum" name="durum" value="Oynuyorum">
-                <label for="oynuyorum">Oynuyorum</label>
-            </div>
-            <div>
-                <label for="yorum">Yorum</label>
-                <textarea id="yorum" name="yorum" rows="4" cols="40"></textarea>
-            </div>
-            <p id="hataMesaji"></p>
-            <button type="submit">Oyunu Ekle</button>
+    <div>
+        <label for="platform">Platform</label>
+        <select id="platform" name="platform">
+            <option value="">Seçiniz</option>
+            <option value="PC">PC</option>
+            <option value="PlayStation">PlayStation</option>
+            <option value="Switch">Switch</option>
+            <option value="XBOX">XBOX</option>
+        </select>
+    </div>
+
+    <div>
+        <p>Oynanma Durumu</p>
+        <input type="radio" id="oynadim" name="durum" value="Oynadım">
+        <label for="oynadim">Oynadım</label>
+
+        <input type="radio" id="oynuyorum" name="durum" value="Oynuyorum">
+        <label for="oynuyorum">Oynuyorum</label>
+    </div>
+
+    <div>
+        <label for="yorum">Yorum</label>
+        <textarea id="yorum" name="yorum" rows="4" cols="40"></textarea>
+    </div>
+
+    <p id="hataMesaji"></p>
+    <button type="submit">Oyunu Ekle</button>
         </form>
     </main>
     <hr>
