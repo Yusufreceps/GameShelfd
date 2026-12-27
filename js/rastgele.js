@@ -1,24 +1,6 @@
-const oyunlar = [
-    "Elden Ring",
-    "The Witcher 3",
-    "Hollow Knight",
-    "Stardew Valley",
-    "Hades",
-    "Celeste",
-    "Portal 2",
-    "Red Dead Redemption 2",
-    "Pokémon Platinum",
-    "The Legend of Zelda: Ocarina of Tİme",
-    "Resident Evil 2",
-    "Oneshot",
-    "Lies of P",
-    "Assasin's Creed",
-    "Hades",
-    "Minecraft",
-    "Dark Souls III",
-    "Silksong",
-    
-];
+const oyunlar = katalog.map(function (o) {
+    return o.ad;
+});
 
 const dugme = document.querySelector("#rastgele-dugme");
 const sonuc = document.querySelector("#rastgele-sonuc");

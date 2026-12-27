@@ -9,7 +9,9 @@
     <link rel="icon" href="img/trflag.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/tema.js" defer></script>
+    <script src="js/oyunlar.js" defer></script>
     <script src="js/rastgele.js" defer></script>
+    <script src="js/oneri.js" defer></script>
 </head>
 
 <body>
@@ -29,10 +31,6 @@
     <main>
         <h1>GameShelfd</h1>
         <div class="kartlar">
-        <section id="yeni-oyun">
-            <h2>Yeni Eklenen Oyunlar</h2>
-            <p>Henüz oyun eklenmedi. Güncellemeleri <a href="https://github.com/Yusufreceps/GameShelfd" target="_blank">GitHub sayfasından</a> takip edin.</p>
-        </section>
         
         <section id="haftanin-oyunu">
             <h2>Haftanın Önerilen Oyunu</h2>
@@ -41,12 +39,18 @@
 
         <section id="gunluk-oneriler">
             <h2>Günlük Öneriler</h2>
-            <p>Arşivinize oyun ekledikçe burada size özel öneriler görünecek.</p>
+            <p id="oneri-mesaj"></p>
+            <div id="oneri-listeleri" class="gizli">
+                <h3>Zevkinize yakın</h3>
+                <ul id="yakin-oneriler"></ul>
+                <h3>Yeni türleri deneyin</h3>
+                <ul id="kesif-oneriler"></ul>
+            </div>
         </section>
         
         <section id="rastgele-oyun">
             <h2>Rastgele Oyun</h2>
-            <p id="rastgele-sonuc">oyun</p>
+            <p id="rastgele-sonuc">Rastgele oyun önerisi için düğmeye basın.</p>
             <button id="rastgele-dugme">Bana bir oyun öner</button>
         </section>
         </div>
